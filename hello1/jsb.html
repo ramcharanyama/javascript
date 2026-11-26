@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+    <h1 id="counter">0</h1>
+    <button id="plus">+1</button>
+    <button id="minus"> -1 </button>
+    <button id="reset">Reset</button>
+
+    <script>
+        let count = 0;
+        const counter = document.getElementById("counter");
+
+        document.getElementById("plus").addEventListener("click", () => {
+            count++;
+            counter.textContent = count;
+            counter.style.color = count > 5 ? "green" : "black";
+        });
+        document.getElementById("minus").addEventListener("click", () => {
+            count--;
+            counter.textContent = count;
+            counter.style.color = count < -5 ? "red" : "black";
+        });
+        document.getElementById("reset").addEventListener("click", () => {
+            count = 0;
+            counter.textContent = count;
+        });
+    </script>
+</body>
+
+</html>
