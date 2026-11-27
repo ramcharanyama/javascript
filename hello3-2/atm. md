@@ -1,0 +1,21 @@
+Next step: ATM withdrawal challenge
+Now I want you to solve the ATM problem I gave earlier.
+function withdraw(amount, balance) {
+    // Your implementation
+}
+
+withdraw(2000, 5000)
+    .then((data) => {
+        // Handle success
+    })
+    .catch((error) => {
+        // Handle failure
+    })
+    .finally(() => {
+        // Complete transaction
+    });
+
+
+One additional condition: Return the remaining balance from your Promise when the withdrawal succeeds.
+
+This time, try solving it without looking at your previous code. You're ready to move beyond basic Promise syntax and start applying it to real-world scenarios.
